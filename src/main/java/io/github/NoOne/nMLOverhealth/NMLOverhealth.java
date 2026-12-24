@@ -13,7 +13,7 @@ public final class NMLOverhealth extends JavaPlugin {
         statConfigManager = JavaPlugin.getPlugin(NMLPlayerStats.class).getStatConfigManager();
 
         overhealthManager = new OverhealthManager(this);
-        overhealthManager.overhealthRegenServerTask();
+        overhealthManager.overhealthTask();
 
         getServer().getPluginManager().registerEvents(new OverhealthListener(this), this);
     }

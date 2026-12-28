@@ -1,5 +1,5 @@
 name: NMLOverhealthSystem
-version: '1.0'
+version: '1.0-SNAPSHOT'
 
 main: io.github.NoOne.nMLOverhealth.NMLOverhealth
 api-version: '26.3'

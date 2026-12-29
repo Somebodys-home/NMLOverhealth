@@ -84,8 +84,8 @@
             <url>https://repo.papermc.io/repository/maven-public/</url>
         </repository>
         <repository>
-            <id>jitpack.io</id>
-            <url>https://jitpack.io</url>
+            <id>github</id>
+            <url>https://maven.pkg.github.com/somebodys-home/*</url> <!-- This allows access to all packages/repos under somebodys-home -->
         </repository>
     </repositories>
 
@@ -103,9 +103,9 @@
             <scope>compile</scope>
         </dependency>
         <dependency>
-            <groupId>com.github.Somebodys-home</groupId>
-            <artifactId>NMLPlayerStats</artifactId>
-            <version>c1c05e8315</version>
+            <groupId>io.github.NoOne</groupId>
+            <artifactId>nmlplayerstats</artifactId>
+            <version>1.0-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>

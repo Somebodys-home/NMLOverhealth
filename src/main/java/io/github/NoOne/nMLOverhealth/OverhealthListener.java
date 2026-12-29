@@ -2,7 +2,6 @@ package io.github.NoOne.nMLOverhealth;
 
 import io.github.NoOne.nMLPlayerStats.StatConfigManager;
 import io.github.NoOne.nMLPlayerStats.statSystem.PlayerStat;
-import io.github.NoOne.nMLPlayerStats.statSystem.ResetStatsEvent;
 import io.github.NoOne.nMLPlayerStats.statSystem.StatChangeEvent;
 import io.github.NoOne.nMLPlayerStats.statSystem.Stats;
 import org.bukkit.Bukkit;
@@ -87,11 +86,5 @@ public class OverhealthListener implements Listener {
                 }
             }.runTaskLater(nmlOverhealth, 1);
         }
-    }
-
-    @EventHandler
-    public void resetOverhealth(ResetStatsEvent event) {
-        Player player = event.getPlayer();
-        player.setAbsorptionAmount(0);
     }
 }
